@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta nane="viewport"content="width=device-width initial-scale=1.0">
+    <title>MovieGo Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎬 MovieGo Booking</h1>
+
+<button onclick="darkMode()">Dark Mode</button>
+
+<input type="text" id="search" placeholder="Search Movie" onkeyup="searchMovie()">
+
+<div class="movies">
+
+<div class="movie">
+<img src="images/movie1.jpg">
+<p>Action Movie</p>
+<button onclick="selectMovie('Action Movie')">Book</button>
+</div>
+
+<div class="movie">
+<img src="images/movie2.jpg">
+<p>Love Movie</p>
+<button onclick="selectMovie('Love Movie')">Book</button>
+</div>
+
+<div class="movie">
+<img src="images/movie3.jpg">
+<p>Comedy Movie</p>
+<button onclick="selectMovie('Comedy Movie')">Book</button>
+</div>
+
+<div class="movie">
+<img src="images/movie4.jpg">
+<p>Horror Movie</p>
+<button onclick="selectMovie('Horror Movie')">Book</button>
+</div>
+
+</div>
+
+<h2 id="moviename"></h2>
+
+<div class="timing">
+<button onclick="selectTime(this)">10AM</button>
+<button onclick="selectTime(this)">2PM</button>
+<button onclick="selectTime(this)">6PM</button>
+</div>
+
+<div class="seats" id="seats"></div>
+
+<h3 id="count">Seats: 0</h3>
+<h3 id="total">Total: ₹0</h3>
+
+<h2>🍿 Snacks</h2>
+
+<div class="snackbox">
+
+<div class="snackitem">
+<img src="images/popcorn.jpg">
+<p>Popcorn</p>
+<button onclick="addPopcorn()">+</button>
+<button onclick="removePopcorn()">-</button>
+<span id="popcount">0</span>
+</div>
+
+<div class="snackitem">
+<img src="images/pepsi.jpg">
+<p>Pepsi</p>
+<button onclick="addPepsi()">+</button>
+<button onclick="removePepsi()">-</button>
+<span id="pepsicount">0</span>
+</div>
+
+</div>
+
+
+<button onclick="confirmBooking()">Confirm Booking</button>
+
+<script src="script.js"></script>
+</body>
+</html>
